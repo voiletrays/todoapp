@@ -1,0 +1,11 @@
+name: workflow dispatch
+on: workflow_dispatch
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: hello github actions
+        run: echo "Hello this is my first github action"
+      - name: Bye github actions
+        run: echo "bye github actions"
+
